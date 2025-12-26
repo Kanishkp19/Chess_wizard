@@ -1,0 +1,31 @@
+[Event "Training Game"]
+[Site "Local"]
+[Date "2024.04.01"]
+[Round "1"]
+[White "Student"]
+[Black "Engine"]
+[Result "0-1"]
+
+1. e4 e5
+2. Nf3 Nc6
+3. Bc4 Bc5
+4. O-O Nf6
+5. d3 d6
+6. c3 O-O
+7. Re1 a6
+8. Bb3 Ba7
+9. Nbd2 h6
+10. h3 Re8
+11. Nf1 Be6
+12. Bc2 d5
+13. exd5 Qxd5
+14. Bb3 Qd7
+15. Nxe5 Nxe5
+16. Rxe5 Bxb3
+17. Rxe8+ Rxe8
+18. Qxb3 Re1+
+19. Kh2 Bxf2
+20. Qxb7 Bg3+
+21. Nxg3 Qxd3
+22. Qxc6 Qxg3+
+23. Kh1 Re1#
